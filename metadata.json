@@ -1,0 +1,6 @@
+{
+  "name": "タイピングRPG",
+  "description": "制限時間内にタイピングして敵を倒して進むRPGゲーム。3回までミスOK！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
